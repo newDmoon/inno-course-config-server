@@ -22,7 +22,7 @@ spring:
 
 app:
   jwt:
-    secret: ${JWT_SECRET_KEY}
+    secret: ${JWT_SECRET_KEY:mySecretKeymySecretKeymySecretKeymySecretKey1234567890123456}
 
 services:
   front:
